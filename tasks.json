@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "content": "Créer la structure modulaire du projet (config, auth, roles, utils, dashboard, data_manager)",
+    "status": "completed"
+  },
+  {
+    "id": "2",
+    "content": "Implémenter l'authentification sécurisée avec bcrypt et gestion de session",
+    "status": "completed"
+  },
+  {
+    "id": "3",
+    "content": "Créer le système de gestion des rôles et permissions (Admin, Data Manager, Chef Projet, Partenaires)",
+    "status": "completed"
+  },
+  {
+    "id": "4",
+    "content": "Développer le dashboard amélioré avec KPIs, carte Folium, graphiques Altair",
+    "status": "completed"
+  },
+  {
+    "id": "5",
+    "content": "Créer le module de gestion des données avec import/édition CSV",
+    "status": "completed"
+  },
+  {
+    "id": "6",
+    "content": "Implémenter le système d'export multi-format (CSV, PNG, PDF) selon les rôles",
+    "status": "completed"
+  }
+]
